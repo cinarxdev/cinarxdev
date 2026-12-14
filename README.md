@@ -2,8 +2,6 @@
 
 Computer Programming student in Istanbul. I build web products with TypeScript and Next.js, and I'm working toward full-stack development with applied AI.
 
-Looking for a summer 2027 internship.
-
 #### Products in use
 
 - **[EduRaf](https://eduraf.com.tr)** · Library management for schools: books, loans, students and staff roles. In daily use at a high school library.
