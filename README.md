@@ -18,8 +18,4 @@ Source code for these is private. Usage as of December 2026.
 - **[tcdd-bilet-yakala](https://github.com/cinarxdev/tcdd-bilet-yakala)** · Watches TCDD train routes and messages you on Telegram when a seat opens.
 - **[lead-radar](https://github.com/cinarxdev/lead-radar)** · Finds newly opened cafés on a map. Built to find customers for Aries Menu.
 
-#### How I work
-
-I build with AI coding tools and own the rest: talking to users, deciding what to build, testing and shipping. Right now I'm strengthening the fundamentals by hand: TypeScript, SQL and tests.
-
 [cinarkun.me](https://cinarkun.me)
