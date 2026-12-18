@@ -1,6 +1,6 @@
 ### Çınar Kün
 
-<img src="terminal.gif" width="504" alt="A small terminal: whoami prints Çınar Kün, Istanbul; ls projects lists eduraf, aries-menu, cinar-vida and watui">
+<img src="terminal.gif" width="100%" alt="A terminal: whoami prints Çınar Kün, Istanbul; ls projects lists eduraf, aries-menu, cinar-vida and watui, next to a pixel calico cat">
 
 Computer Programming student in Istanbul. I build web products with TypeScript and Next.js and terminal tools in Go, and I'm working toward full-stack development with applied AI.
 
